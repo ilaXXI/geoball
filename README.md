@@ -66,3 +66,4 @@ Documentation du quiz via la gateway : http://127.0.0.1:31380/quizzes/docs.
 Tests et qualité : `python scripts/course.py verify` après installation des
 dépendances de développement des deux services.
 [TP 01 et vérifications GitHub](docs/tp01.md).
+[TP 02 : références immuables et preuves des images](docs/tp02.md).
